@@ -52,10 +52,8 @@ header nav .Resuax_sociaux li a i{
   }
 
 .amine {
-    /* Styles pour la section Accueil (index.html) */
     display: flex;
     margin: auto;
-    /* L'en-tête est fixed, donc on pousse le contenu sous celui-ci */
     margin-top: 90px; 
   }
 .amine .texte{
@@ -98,11 +96,9 @@ header nav .Resuax_sociaux li a i{
   color: #00d475;
 }
 .parco {
-  /* Styles pour la section Mon Parcours (parcours.html) */
   color: #c8c6c6; 
   padding: 20px; 
   text-align: left;
-  /* Marge pour le défilement */
   margin-top: 90px; 
   
 }
@@ -118,18 +114,12 @@ header nav .Resuax_sociaux li a i{
   color: #00d475;
   font-size: 30px;
 
-
 }
-
-
 .competences{
-  /* Styles pour la section Mes Compétences (competences.html) */
   padding: 20px;
   color: #c8c6c6;
   margin-top: 90px;
 }
-
-
 th, td {
   border: 2px solid white; 
   padding: 10px;
@@ -146,13 +136,11 @@ table {
   text-align: center;
 }
 .avenir{
-  /* Styles pour la section Vision d’Avenir (Vision_Avenir.html) */
   margin-top: 75px;
   color:#c8c6c6;
   padding: 20px; 
 }
 .contact{
-  /* Styles pour la section Contact (contact.html) */
   padding: 20px;
   color: #c8c6c6;
   margin-top: 90px;
@@ -192,4 +180,5 @@ table {
 }
 .avenir .INFO{
   color: white;
+
 }
